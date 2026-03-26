@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Subject List</title>
+    </head>
+
+    <body>
+
+        <input type="text" id="subject" placeholder="Nhập tên môn học">
+        <button onclick="addSubject()">Thêm môn học</button>
+
+        <ol id="subjectList">
+            <li>Toán</li>
+            <li>Lý</li>
+            <li>Hóa</li>
+        </ol>
+
+        <script>
+function addSubject(){
+    let subjectName = document.getElementById("subject").value;
+
+    if(subjectName.trim() === ""){
+        alert("Tên môn học không được để trống!");
+        return;
+    }
+
+    let li = document.createElement("li");
+    li.innerText = subjectName;
+
+    document.getElementById("subjectList").appendChild(li);
+
+    document.getElementById("subject").value = "";
+}
+</script>
+
+    </body>
+</html>

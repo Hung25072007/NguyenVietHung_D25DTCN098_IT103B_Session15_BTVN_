@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <style>
+    .success{
+        color: green;
+        font-size: 28px;
+    }
+    .error{
+        color: red;
+        font-size: 28px;
+    }
+</style>
+    </head>
+
+    <body>
+
+        <p>Hãy nhập email đúng định dạng (@ và kết thúc .com hoặc .vn)</p>
+
+        <input type="text" id="email" placeholder="Nhập email">
+        <br><br>
+
+        <span id="result"></span>
+        <br><br>
+
+        <button onclick="checkEmail()">check</button>
+
+        <script>
+function checkEmail(){
+    let email = document.getElementById("email").value;
+    let result = document.getElementById("result");
+
+    let regex = /^[^\s@]+@[^\s@]+\.(com|vn)$/;
+
+    if(regex.test(email)){
+        result.innerHTML = "email hợp lệ!";
+        result.className = "success";
+    }else{
+        result.innerHTML = "email không hợp lệ!";
+        result.className = "error";
+    }
+}
+</script>
+
+    </body>
+</html>

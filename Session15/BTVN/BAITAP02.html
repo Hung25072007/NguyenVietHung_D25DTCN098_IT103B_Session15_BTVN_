@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Count Button Clicks</title>
+    </head>
+
+    <body>
+
+        <button onclick="countClick()" style="font-size:40px;">
+            Bấm vào tôi
+        </button>
+
+        <h1>Số lần bấm: <span id="count">0</span></h1>
+
+        <script>
+let clicks = 0;
+
+function countClick(){
+    clicks++;
+    document.getElementById("count").innerText = clicks;
+}
+</script>
+
+    </body>
+</html>
